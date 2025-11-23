@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lie Detector</string>
+    <string name="settings">Settings</string>
+    <string name="detection_mode">Detection Mode</string>
+    <string name="start_analysis">START ANALYSIS</string>
+    <string name="no_fingerprint_sensor">No fingerprint sensor detected</string>
+    <string name="fingerprint_sensor_unavailable">Fingerprint sensor unavailable</string>
+    <string name="no_fingerprints_enrolled">No fingerprints enrolled</string>
+    <string name="authentication_error">Authentication error: %1$s</string>
+    <string name="authentication_failed">Authentication failed</string>
+    <string name="lie_detector_analysis">Lie Detector Analysis</string>
+    <string name="hold_finger_on_sensor">Hold your finger on the sensor</string>
+    <string name="keep_finger_steady">Keep your finger steady for 3 seconds</string>
+    <string name="cancel">Cancel</string>
+    <string name="analyzing">ANALYZING...</string>
+    <string name="keep_finger_on_sensor_instruction">Keep your finger on the sensor...</string>
+    <string name="analyzing_with_progress">ANALYZING... %1$ds</string>
+    <string name="ready">READY</string>
+    <string name="press_start_to_begin">Press START to begin analysis</string>
+    <string name="truth">✓ TRUTH</string>
+    <string name="lie_detected">✗ LIE DETECTED</string>
+    <string name="detection_settings">Detection Settings</string>
+    <string name="lie_detector_title">LIE DETECTOR</string>
+</resources>

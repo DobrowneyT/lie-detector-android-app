@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Detection Mode"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choose how the lie detector determines results:"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="24dp" />
+
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/radioRandom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Random (50/50)"
+            android:textSize="16sp"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Randomly determines truth or lie with equal probability"
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:paddingStart="48dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp" />
+
+        <RadioButton
+            android:id="@+id/radioAlwaysTrue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Always Truth"
+            android:textSize="16sp"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Always shows TRUTH result"
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:paddingStart="48dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp" />
+
+        <RadioButton
+            android:id="@+id/radioAlwaysLie"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Always Lie"
+            android:textSize="16sp"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Always shows LIE DETECTED result"
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:paddingStart="48dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp" />
+
+        <RadioButton
+            android:id="@+id/radioGyroscope"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gyroscope Control"
+            android:textSize="16sp"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tilt phone right = TRUTH, Tilt phone left = LIE"
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:paddingStart="48dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp" />
+
+    </RadioGroup>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDDDDD"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="How to use Gyroscope mode:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="• Hold the phone and subtly tilt it while testing\n• Tilt RIGHT (toward your right hand) for TRUTH\n• Tilt LEFT (toward your left hand) for LIE\n• Keep the phone relatively flat for random result"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:lineSpacingExtra="4dp" />
+
+</LinearLayout>
